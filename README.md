@@ -86,7 +86,7 @@ Plant-Disease-System
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Plant-Disease-System.git
+git clone https://github.com/Darchol2677/Plant-Disease-System.git
 ```
 
 Move inside project
@@ -108,7 +108,7 @@ pip install -r requirements.txt
 ```bash
 python Train.py
 ```
-The trained model is uploded in save_model/ if you want it you csn ude this model or train the model from your dataset
+The trained model is uploded in save_model/ if you want you can use this model or train the model from your dataset
 The trained model will be saved in
 
 ```
@@ -173,6 +173,7 @@ Supported Plants:
 | Dataset | PlantVillage |
 | Classes | 15 |
 | Image Size | 224×224 |
+| val accurancy | 97.67881035|
 
 
 
